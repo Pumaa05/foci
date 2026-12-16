@@ -1,0 +1,11 @@
+body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; background: #eef2f5; color: #17232e; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 12px 24px; background: #163a52; color: #fff; }
+header button { --mdc-text-button-label-text-color: #fff; }
+main { max-width: 960px; margin: 24px auto; padding: 0 16px; }
+.login { max-width: 360px; margin: 12vh auto; }
+mat-card { padding: 24px; margin-bottom: 24px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px 16px; }
+.column { display: flex; flex-direction: column; gap: 8px; }
+.table { overflow-x: auto; }
+table { width: 100%; }
+.error { color: #b3261e; }
